@@ -1,0 +1,1 @@
+refactor: reimplement Engine as a fully dynamic pure-Python adapter and remove obsolete Rust mock testing suite
