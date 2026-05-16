@@ -1,0 +1,111 @@
+{
+  "config": {
+    "K": 16,
+    "N": 64,
+    "noise_levels": [
+      0.5,
+      0.7,
+      0.8
+    ],
+    "n_per_level": 250,
+    "n_aniso": 16,
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "retrieval_full_at_delta": 0.08,
+    "anisotropy_full_at_factor": 5.0,
+    "dynamics_gate_fraction": 0.6
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "direct_classify_acc": 0.892,
+      "baseline_acc": 0.864,
+      "agent_acc": 0.8626666666666667,
+      "delta": -0.0013333333333332975,
+      "dynamics_adds_value": false,
+      "baseline_spread": 237.78345469999945,
+      "agent_spread": 237.38370167788807,
+      "spread_reduction": 0.969286120091718,
+      "duration_s": 29.41
+    },
+    {
+      "seed": 101,
+      "direct_classify_acc": 0.8866666666666667,
+      "baseline_acc": 0.7906666666666666,
+      "agent_acc": 0.7893333333333333,
+      "delta": -0.0013333333333332975,
+      "dynamics_adds_value": false,
+      "baseline_spread": 57.740599711204254,
+      "agent_spread": 59.34531709352345,
+      "spread_reduction": 0.9677003989385218,
+      "duration_s": 29.57
+    },
+    {
+      "seed": 202,
+      "direct_classify_acc": 0.8773333333333333,
+      "baseline_acc": 0.37466666666666665,
+      "agent_acc": 0.376,
+      "delta": 0.001333333333333353,
+      "dynamics_adds_value": false,
+      "baseline_spread": 39.8856225494447,
+      "agent_spread": 39.86303480809004,
+      "spread_reduction": 1.000562621859652,
+      "duration_s": 35.07
+    },
+    {
+      "seed": 303,
+      "direct_classify_acc": 0.892,
+      "baseline_acc": 0.6213333333333333,
+      "agent_acc": 0.6213333333333333,
+      "delta": 0.0,
+      "dynamics_adds_value": false,
+      "baseline_spread": 78.12061202747405,
+      "agent_spread": 78.02847473372707,
+      "spread_reduction": 1.001081315148483,
+      "duration_s": 35.07
+    },
+    {
+      "seed": 404,
+      "direct_classify_acc": 0.8826666666666667,
+      "baseline_acc": 0.5693333333333334,
+      "agent_acc": 0.5653333333333334,
+      "delta": -0.0040000000000000036,
+      "dynamics_adds_value": false,
+      "baseline_spread": 73.5284429401293,
+      "agent_spread": 73.42709508913966,
+      "spread_reduction": 1.0011216630864104,
+      "duration_s": 34.29
+    }
+  ],
+  "aggregated": {
+    "mean_delta": -0.0010666666666666492,
+    "min_delta": -0.0040000000000000036,
+    "mean_reduction": 0.987950423824957,
+    "min_reduction": 0.9677003989385218,
+    "dynamics_gate_pass_rate": 0.0,
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "n_seeds": 5
+  },
+  "score": {
+    "retrieval_pts": 0.0,
+    "anisotropy_pts": 0.0,
+    "code_quality_pts": "(manual, up to 10)",
+    "total_automated": 0.0,
+    "max_automated": 90.0,
+    "notes": [
+      "mean delta <= 0 \u2014 agent does not beat the \u03a0=I baseline on average",
+      "mean reduction <= 1.0 \u2014 precision is not improving the spread"
+    ]
+  }
+}

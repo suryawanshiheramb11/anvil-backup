@@ -29,4 +29,3 @@ report.json
 !.env.example
 *.pem
 *.key
-
